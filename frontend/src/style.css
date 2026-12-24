@@ -1,0 +1,294 @@
+:root {
+  --el-color-primary: #2266be;
+  --ink: #213451;
+  --blue: #1e579d;
+  color: var(--ink);
+  font:
+    14px/1.6 "Microsoft YaHei",
+    "PingFang SC",
+    sans-serif;
+  background: #f3f6fa;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2 {
+  margin: 0;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+h1 {
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+h2 {
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+.login {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: #edf3fb;
+}
+.box {
+  background: white;
+  padding: 40px 38px;
+  width: min(400px, 92vw);
+  border: 1px solid #dbe5f3;
+  border-radius: 8px;
+  box-shadow: 0 8px 28px #1a4e8510;
+}
+.box .brand {
+  justify-content: center;
+  color: var(--blue);
+  margin-bottom: 28px;
+  font-size: 22px;
+}
+.box label {
+  display: block;
+  margin: 16px 0 6px;
+}
+.box button {
+  width: 100%;
+  margin: 26px 0 12px;
+}
+.box small {
+  display: block;
+  text-align: center;
+}
+header,
+.brand,
+.bar,
+.line,
+header button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 62px;
+  z-index: 30;
+  color: #fff;
+  background: #1d559a;
+  padding: 0 26px;
+}
+header button {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 14px;
+  gap: 6px;
+  padding: 4px;
+}
+header button:hover {
+  background: #ffffff16;
+}
+.brand {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  gap: 10px;
+}
+.brand .el-icon {
+  font-size: 29px;
+}
+.role {
+  font-size: 13px;
+  color: #dbeaff;
+}
+.spacer {
+  flex: 1;
+}
+aside {
+  position: fixed;
+  inset: 62px auto 0 0;
+  width: 202px;
+  padding: 18px 12px;
+  background: #fff;
+  border-right: 1px solid #e2e8ef;
+  z-index: 20;
+  overflow: auto;
+}
+aside .el-menu {
+  border: none;
+}
+aside .el-menu-item {
+  height: 46px;
+  color: #41516b;
+  border-radius: 5px;
+  margin: 3px 0;
+}
+aside .el-menu-item .el-icon {
+  font-size: 18px;
+  margin-right: 12px;
+}
+aside .el-menu-item.is-active {
+  background: #eaf2fe;
+  font-weight: bold;
+  color: var(--el-color-primary);
+}
+main {
+  padding: 84px 28px 30px;
+  margin-left: 202px;
+  max-width: 1640px;
+}
+section,
+.cards > div {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 20px;
+  min-width: 0;
+  margin-bottom: 18px;
+}
+.cards,
+.charts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.cards > div {
+  padding: 16px 22px;
+  color: #606f84;
+}
+.cards b {
+  display: block;
+  font: 600 28px/1.35 Arial;
+  color: #215ea7;
+  margin-top: 6px;
+}
+.charts {
+  grid-template-columns: 1.3fr 1fr;
+}
+.charts section > div {
+  height: 282px;
+}
+.bar,
+.line {
+  flex-wrap: wrap;
+}
+.line {
+  padding-top: 14px;
+  border-top: 1px solid #eee;
+  gap: 22px;
+}
+.bar {
+  margin-bottom: 16px;
+}
+.bar:last-child,
+.bar h2 {
+  margin-bottom: 0;
+}
+.bar .el-input,
+.bar .el-select {
+  width: 184px;
+  max-width: 100%;
+}
+.bar .wide {
+  width: 324px;
+}
+.bar .el-button + .el-button {
+  margin-left: 0;
+}
+main .el-table {
+  --el-table-header-bg-color: #f2f6fb;
+  --el-table-header-text-color: #3d5069;
+  --el-table-text-color: #34445c;
+  --el-table-row-hover-bg-color: #eff6ff;
+}
+main .el-table .el-table__cell {
+  padding: 10px 0;
+}
+main .el-table th.el-table__cell {
+  padding: 11px 0;
+}
+small {
+  color: #64758b;
+  font-size: 13px;
+}
+.fail {
+  color: #ca3127;
+}
+.el-pagination {
+  margin-top: 18px;
+  justify-content: flex-end;
+  overflow: auto;
+}
+header .toggle {
+  display: none;
+}
+@media (max-width: 850px) {
+  header .toggle {
+    display: flex;
+    font-size: 22px;
+    cursor: pointer;
+  }
+  aside {
+    display: none;
+  }
+  aside.open {
+    display: block;
+  }
+  .mask {
+    position: fixed;
+    inset: 62px 0 0;
+    background: #14284255;
+    z-index: 19;
+  }
+  main {
+    margin: 0;
+    padding: 80px 14px 20px;
+  }
+  .charts {
+    grid-template-columns: 1fr;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .cards > div {
+    margin: 0;
+    padding: 12px 16px;
+  }
+  .cards b {
+    font-size: 24px;
+  }
+  section {
+    padding: 14px;
+  }
+  header {
+    padding: 0 12px;
+    gap: 6px;
+  }
+  .role,
+  header .brand .el-icon {
+    display: none;
+  }
+  header .brand {
+    font-size: 16px;
+    letter-spacing: 0;
+  }
+  header button {
+    font-size: 12px;
+  }
+  .el-pagination {
+    justify-content: flex-start;
+  }
+  .bar {
+    gap: 8px;
+  }
+  .bar .el-select {
+    width: 100%;
+  }
+  .line {
+    gap: 10px;
+  }
+}
